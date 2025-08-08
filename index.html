@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSV Data Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>CSV Data Visualizer</h1>
+    <p>Upload a CSV file to visualize its data. The application is designed for academic use and is suitable for GitHub Pages.</p>
+
+    <div class="container">
+        <div class="controls">
+            <h2>Controls</h2>
+            <div class="control-group">
+                <label for="csv-file">Upload CSV File:</label>
+                <input type="file" id="csv-file" accept=".csv">
+            </div>
+            <div class="control-group">
+                <label for="chart-type">Chart Type:</label>
+                <select id="chart-type">
+                    <option value="scatter">Scatter Plot</option>
+                    <option value="line">Line Graph</option>
+                    <option value="bar">Bar Chart</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label for="x-axis">X-Axis:</label>
+                <select id="x-axis"></select>
+            </div>
+            <div class="control-group">
+                <label for="y-axis">Y-Axis:</label>
+                <select id="y-axis"></select>
+            </div>
+            <div class="control-group">
+                <label for="chart-title">Chart Title:</label>
+                <input type="text" id="chart-title" placeholder="Enter chart title">
+            </div>
+             <div class="control-group">
+                <button id="update-chart">Update Chart</button>
+            </div>
+        </div>
+
+        <div id="chart-container">
+            <div id="chart"></div>
+        </div>
+    </div>
+
+    <div id="table-container">
+        <h2>Data</h2>
+        <table id="csv-table"></table>
+    </div>
+
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
